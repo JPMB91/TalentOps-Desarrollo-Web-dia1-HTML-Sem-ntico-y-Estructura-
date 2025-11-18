@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi portafolio</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        color: #333;
+      }
+
+      header {
+        background: #2c3e50;
+        color: white;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      nav {
+        background: #34495e;
+        padding: 1rem;
+      }
+
+      nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+        transition: background 0.3s;
+      }
+
+      nav a:hover {
+        background: #3498db;
+      }
+
+      main {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+      }
+
+      section {
+        margin-bottom: 3rem;
+      }
+
+      .hero {
+        text-align: center;
+        background: #ecf0f1;
+        padding: 3rem;
+        border-radius: 8px;
+      }
+
+      .proyectos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+      }
+
+      .proyecto {
+        border: 1px solid #ddd;
+        padding: 1rem;
+        border-radius: 8px;
+      }
+
+      form {
+        max-width: 500px;
+        margin: 0 auto;
+        display: grid;
+        gap: 1rem;
+      }
+
+      label {
+        font-weight: bold;
+      }
+
+      input,
+      textarea,
+      select {
+        width: 100%;
+        padding: 0.5rem;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+      }
+
+      button {
+        background: #3498db;
+        color: white;
+        padding: 0.75rem;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+
+      button:hover {
+        background: #2980b9;
+      }
+
+      footer {
+        background: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+        margin-top: 3rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Juan Maldonado</h1>
+      <p>Desarrollador Web Fullstack</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre Mi</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Formulario de contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="inicio">
+        <h2>Bienvenid/a MÍ Portafolio</h2>
+        <p>
+          Soy un desarrollador full stack enfocado principalmente en Java 20
+        </p>
+        <a href="#contacto"><button>Contáctame</button></a>
+      </section>
+
+      <section id="sobre-mi">
+        <h2>Sobre Mí</h2>
+
+        <article>
+          <p>
+            Soy un desarrollador Fullstack con experiencia en Javascript, React,
+            Node.js, Java y AWS
+          </p>
+
+          <h3>Habilidades</h3>
+
+          <ul>
+            <li>Html, CSS3, JavaScript ES6+</li>
+            <li>React, Node.js, Express</li>
+            <li>Java, JPA, MVC</li>
+            <li>SQL, MongoDB</li>
+            <li>GIT, GitHub</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="proyectos">
+        <h2>Proyectos</h2>
+        <div>
+          <article>
+            <h3>Proyecto 1: Aplicación de Tareas</h3>
+            <p>
+              Una aplicación web para gestionar tareas diarias, construida con
+              React y Node.js.
+            </p>
+            <p><strong>Tecnologías:</strong> JavaScript, API REST, Chart.js</p>
+          </article>
+
+          <article>
+            <h3>Proyecto 2: Tienda en Línea</h3>
+            <p>
+              Plataforma de comercio electrónico desarrollada con Java y Spring
+              Boot.
+            </p>
+            <p><strong>Tecnologías:</strong> JavaScript, API REST, Chart.js</p>
+          </article>
+
+          <article class="proyecto">
+            <h3>Weather Dashboard</h3>
+            <p>
+              Dashboard meteorológico con datos en tiempo real y pronósticos.
+            </p>
+            <p><strong>Tecnologías:</strong> JavaScript, API REST, Chart.js</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <form action="/contacto" method="post">
+          <fieldset>
+            <legend>Envíar Mensaje</legend>
+            <label for="nombre">Nombre Completo:</label>
+            <input
+              type="text"
+              name="nombre"
+              id="nombre"
+              required
+              minlength="3"
+            />
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required />
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" name="telefono" id="telefono" />
+
+            <label for="asunto">Asunto:</label>
+            <select name="asunto" id="asunto" required>
+              <option value="">Seleccione un asunto</option>
+              <option value="consulta">Consulta</option>
+              <option value="proyecto">Propuesta de Proyecto</option>
+              <option value="proyecto">Oferta laboral</option>
+              <option value="otro">Otro</option>
+            </select>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea
+              name="mensaje"
+              id="mensaje"
+              required
+              minlength="10"
+              rows="5"
+            ></textarea>
+
+            <label for="nombre">Nombre Completo:</label>
+            <input
+              type="text"
+              name="nombre"
+              id="nombre"
+              required
+              minlength="3"
+            />
+          </fieldset>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Juan Maldonado. Todos los derechos reservados.</p>
+      <p>
+        <a href="https://github.com/JPMB91" target="_blank">GitHub</a> |
+        <a
+          href="https://www.linkedin.com/in/juan-maldonado-burgos-22b026173/"
+          target="_blank"
+          >LinkedIn</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
